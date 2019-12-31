@@ -23,7 +23,7 @@
 |`title`	|string	        |not null|
 |`subtitle`	|string	        |not null|
 |`teacher_id`     |integer	|not null, foreign key|
-|`price`        |integer
+|`price`        |integer        |not null|
 |`rating`       |integer	|not null|
 |`rating_count` |integer	|not null|
 |`student_count`|integer	|not null|
