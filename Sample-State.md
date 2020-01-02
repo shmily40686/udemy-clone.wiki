@@ -43,7 +43,7 @@
 		 		rating_count: 5,
 		 		student_count: 5,
 		 	},
-		}
+		},
 		courseContent: {
 	 		1: {
 	 			id: 1,
