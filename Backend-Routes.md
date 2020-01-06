@@ -11,7 +11,7 @@
 * `DELETE /api/session` - log out
 
 ## Course
-* `GET /api/course` - get course to displayed in home page
+* `GET /api/course` - get multiple courses
 * `GET /api/course/:courseId` - get the course information
 
 ## Reviews
