@@ -31,6 +31,7 @@
 |`learning_goals`|text          |not null|
 |`requirements` |text           |not null|
 |`description`  |text           |not null|
+|`audience`     |text           |not null|
 |`created_at`   |datetime       |not null|
 |`updated_at`   |datetime       |not null|
 
@@ -41,6 +42,7 @@
 |`id`           |integer        | not null, unique |
 |`course_id`    |integer        | not null, foreign key |
 |`index`        |integer        | not null |
+|`title`        |string         | not null |
 |`created_at`   |datetime       |not null|
 |`updated_at`   |datetime       |not null|
 
