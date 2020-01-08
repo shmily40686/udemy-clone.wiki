@@ -11,8 +11,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/`
   * `Home` - Landing page with course list and company info
     * `HomeSearchPanel` - The search panel on the home page
-    * `UserTestimonial` - Student review of website
-    * `TrustedCompany` - Companies that have endorsed website
+    * `UserTestimonial` - Student review of the website  and trusted company
   * `Login` - Login form
   * `Signup` - Sign up form
   * `CourseIndex` - List of Courses
