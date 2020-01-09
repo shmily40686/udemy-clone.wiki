@@ -20,7 +20,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/course/:courseId`
   * `CourseSidebar` - Sidebar with course overview details
   * `CourseHeading` - Header for course, displays main info
-  * `CourseDetails` - Container for course details
+  * `CourseInfo` - Container for course details
   * `CourseContentIndex` - List of course contents
     * `CourseContent` - Singe course content section
       * `VideoIndex` - List of videos for the course content
