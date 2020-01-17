@@ -8,16 +8,18 @@
 ### 3. Home page (01/09/2020,2 days)
 * home page can display courses
 * home page has search course
+* home page should fetch all course to show customized discovery feed
 * header footer should down to display
 
 ### 4.course show page(01/11/2020, 2 days)
-* each course should render the title ..
-* side-bar should work
-* course-content should work ,able to play video
+* each course should render the title and information about his class..
+* course-content should work ,able to drop down a video list, and click the list should play video
+* video player need display the video for course
 
-### 5.video list and player(01/12/2020,1 day)
-* video list need display the video for course
-* able to swtich main player
+### 5.Review(01/12/2020,1 day)
+* user should able make a new review
+* user should able delete and update a review
+*reviews should able to load more from the database by click the button
 
 ### 6.home page search part(01/13/2020,1 day)
 * able to search the course
